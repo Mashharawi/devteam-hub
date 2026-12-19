@@ -1,0 +1,17 @@
+
+{
+  "name": "Sara Omar",
+  "email": "sara@example.com",
+  "specialization": "Docker & CI/CD",
+  "bio": "Interested in automation and containerization.",
+  "photo": "/students/student-02.jpg",
+  "githubUrl": null,
+  "projects": [
+    {
+      "title": "Docker Multi-Service Application",
+      "description": "Deploying a web application using Docker Compose.",
+      "repositoryUrl": null,
+      "demoUrl": null
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+
+{
+  "name": "Omar Hassan",
+  "email": "omar@example.com",
+  "specialization": "Terraform & Kubernetes",
+  "bio": "Interested in infrastructure automation.",
+  "photo": "/students/student-03.jpg",
+  "githubUrl": null,
+  "projects": [
+    {
+      "title": "AWS Infrastructure",
+      "description": "Provisioning cloud infrastructure using Terraform.",
+      "repositoryUrl": null,
+      "demoUrl": null
+    }
+  ]
+}

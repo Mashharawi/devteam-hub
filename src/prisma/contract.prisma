@@ -1,0 +1,33 @@
+// use prisma-8
+model Student {
+  id             Int                @id @default(autoincrement())
+  email          String             @unique
+  name           String
+  bio            String?
+  photo          String?
+  githubUrl      String?
+  specialization String?
+  projects       Project[]
+  createdAt      DateTime           @default(now()) @onCreate(now())
+  updatedAt      temporal.UpdatedAt
+}
+
+model Project {
+  id            Int                @id @default(autoincrement())
+  title         String
+  description   String?
+  repositoryUrl String?
+  demoUrl       String?
+  student       Student            @relation(fields: [studentId], references: [id])
+  studentId     Int
+  createdAt     DateTime           @default(now()) @onCreate(now())
+  updatedAt     temporal.UpdatedAt
+}
+
+model Announcement {
+  id        Int                @id @default(autoincrement())
+  title     String
+  content   String
+  createdAt DateTime           @default(now()) @onCreate(now())
+  updatedAt temporal.UpdatedAt
+}

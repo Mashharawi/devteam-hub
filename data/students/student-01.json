@@ -1,0 +1,17 @@
+
+{
+  "name": "Ahmed Ali",
+  "email": "ahmed@example.com",
+  "specialization": "Linux & AWS",
+  "bio": "Interested in Linux administration and cloud computing.",
+  "photo": "/students/student-01.jpg",
+  "githubUrl": null,
+  "projects": [
+    {
+      "title": "Linux Server Automation",
+      "description": "Automating Ubuntu server configuration using Bash.",
+      "repositoryUrl": null,
+      "demoUrl": null
+    }
+  ]
+}
